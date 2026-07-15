@@ -1,0 +1,22 @@
+# Dependencies and builds
+node_modules/
+.next/
+out/
+
+# Local environment and deployment state
+.env
+.env.local
+.env.*.local
+.vercel/
+
+# Generated caches and logs
+*.log
+*.tsbuildinfo
+__pycache__/
+*.pyc
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
